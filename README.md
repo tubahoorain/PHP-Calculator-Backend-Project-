@@ -1,1 +1,32 @@
-# PHP-Calculator-Backend-Project-
+<h1>PHP Bootstrap Calculator</h1>
+
+A simple and beautiful PHP calculator built using Bootstrap 5.  
+It performs basic arithmetic operations — addition, subtraction, multiplication, and division — with a responsive and modern UI.
+
+<h2>Features</h2>
+<ul>
+  <li> Built with **PHP** and **Bootstrap 5</li>
+  <li>Responsive design (works on mobile & desktop)</li>
+  <li>Supports 4 basic operations</li>
+  <li>Error handling for division by zero</li>
+</ul>
+
+<h2>Technologies Used</h2>
+- HTML5
+- CSS3
+- Bootstrap 5
+- PHP
+
+## ⚙️ How to Run
+1. Download or clone this repository.
+2. Place the project folder in your local server directory (e.g., `htdocs` for XAMPP).
+3. Start Apache from XAMPP Control Panel.
+4. Open your browser and go to:  
+
+
+<h1>Here’s how the calculator looks:</h1>
+<br><br>
+![Capture1](https://github.com/user-attachments/assets/53504286-42de-4a48-b7fa-863271175779)
+<br><br>
+![Capture2](https://github.com/user-attachments/assets/b611939c-fc0f-4ca2-ba15-cf89a48c2d10)
+
