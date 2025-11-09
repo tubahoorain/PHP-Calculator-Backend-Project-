@@ -26,7 +26,8 @@ It performs basic arithmetic operations — addition, subtraction, multiplicatio
 
 <h1>Here’s how the calculator looks:</h1>
 <br><br>
-![Capture1](https://github.com/user-attachments/assets/75bf176b-f18d-4e2c-8cc3-1902339424e0)
+
+![Capture1](https://github.com/user-attachments/assets/ac4cb697-a5a3-4e37-bacf-d5e9fb5e7e3c)
 
 <br><br>
 
